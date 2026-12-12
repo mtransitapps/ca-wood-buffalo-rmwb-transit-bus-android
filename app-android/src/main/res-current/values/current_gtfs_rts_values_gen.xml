@@ -4,9 +4,9 @@
     <bool name="current_gtfs_rts_schedule_available">true</bool>
     <bool name="current_gtfs_rts_frequency_available">false</bool>
     <string name="current_gtfs_rts_area_min_lat">56.65388779</string>
-    <string name="current_gtfs_rts_area_max_lat">56.788512</string>
+    <string name="current_gtfs_rts_area_max_lat">56.77926764</string>
     <string name="current_gtfs_rts_area_min_lng">-111.4841937</string>
     <string name="current_gtfs_rts_area_max_lng">-111.3264264</string>
-    <integer name="current_gtfs_rts_first_departure_in_sec">1787310720</integer><!-- 2026/08/21 05:12:00 CST -->
-    <integer name="current_gtfs_rts_last_departure_in_sec">1796969100</integer><!-- 2026/12/11 00:05:00 CST -->
+    <integer name="current_gtfs_rts_first_departure_in_sec">1796987520</integer><!-- 2026/12/11 05:12:00 CST -->
+    <integer name="current_gtfs_rts_last_departure_in_sec">1805436360</integer><!-- 2027/03/19 00:06:00 CST -->
 </resources>

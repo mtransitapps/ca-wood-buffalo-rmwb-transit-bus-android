@@ -50,7 +50,6 @@
 5020,'','Real Martin Dr After Webb Dri',56.72665,-111.46897,2,1626649
 5021,'','Real Martin Dr & JW Mann Dr',56.73119,-111.46492,2,1626650
 5022,'','Dickins Dr & McConachie Cresc',56.73543,-111.46432,2,1626651
-5023,'','Dickins Dr & Pentacostal Asse',56.73754,-111.46673,2,1626652
 5024,'','Ross Haven Dr & St Pauls Ele',56.73427,-111.42038,2,1626653
 5025,'','Ross Haven Dr & Romany St',56.73654,-111.41668,2,1626654
 5026,'','Ross Haven Dr Near Rosslyn St',56.73808,-111.41482,2,1626655
@@ -98,7 +97,6 @@
 5083,'','Dickins Dr & Becker Cr',56.73793,-111.46977,2,1626838
 5084,'','Dickins Dr & Kennedy Cr',56.73714,-111.47404,2,1626839
 5085,'','Dickins Dr Before Fullerton D',56.73713,-111.47400,2,1626840
-5087,'','Dickins Dr @ Heritage Gln',56.73675,-111.46555,2,1626842
 5088,'','Dickins Dr & Cruickshank Rd',56.73548,-111.46457,2,1626843
 5089,'','Dickins Dr Before Thickwood B',56.73387,-111.46449,2,1626844
 5090,'','Eymundson Rd Across From Elmor',56.72777,-111.44423,2,1626866
@@ -108,32 +106,24 @@
 5097,'','Wolverine Dr Across From Whit',56.72550,-111.45529,2,1626873
 5099,'','Wolverine Dr @ Westview Scho',56.72655,-111.44954,2,1626875
 6001,'','Rodeo Dr Before Mustang Rd',56.65517,-111.33466,2,1656379
-6003,'','Arabian Dr Before Mustang Roa',56.65554,-111.32796,2,1656381
 6004,'','MacKenzie Blvd Before MacLe',56.66091,-111.32806,2,1656382
 6008,'','MacDonald Cres After MacKenzie B',56.66351,-111.33326,0,1656386
 6009,'','MacDonald Cres @ MacKenzie St',56.66410,-111.33905,0,1656387
-6013,'','MacKay Cr After MacKenzie',56.67052,-111.33690,0,1656412
-6015,'','Grenadier Street',56.67169,-111.33025,2,1656414
-6017,'','Greenwich Lane @ Greely Rd',56.67456,-111.33239,2,1656416
 6019,'','Greely Rd @ Greely Rd Schoo',56.67509,-111.34288,2,1656418
 6020,'','Gregoire Dr @ Grenfell Cres',56.67800,-111.34764,2,1656440
 6021,'','Gregoire Dr @ Esso Sta',56.68047,-111.34815,2,1656441
-6022,'','Gregoire Dr Across From Advan',56.68418,-111.34845,2,1656442
 6023,'','Gregoire Dr Across From Grand',56.68171,-111.34876,2,1656443
 6024,'','Gregoire Dr Across From Grenf',56.67831,-111.34805,2,1656444
-6026,'','Greely Rd Across Greely Rd S',56.67521,-111.34285,2,1656446
 6027,'','Greely Road & Grant Way',56.67480,-111.33899,2,1656447
 6028,'','Greely Rd @ Greenwich Ln',56.67456,-111.33259,2,1656448
 6029,'','Greenwich Ln After Grenoble Cr',56.67324,-111.32978,2,1656449
 6030,'','Grenoble Cr & Grenadier St',56.67189,-111.33048,2,1656471
 6031,'','MacLean Rd Before MacKay Cresc',56.67081,-111.33074,2,1656472
-6032,'','MacKay Cr After Greenwich',56.67095,-111.33626,2,1656473
 6037,'','MacKenzie Blvd Before 2Nd',56.66189,-111.32937,2,1656478
 6039,'','MacKenzie Boulevard',56.66073,-111.32842,2,1656480
 6040,'','MacKenzie Blvd Across From',56.65818,-111.32688,2,1656502
 6041,'','Arabian Dr After Musttang Roa',56.65412,-111.32778,2,1656503
 6043,'','Mustang Rd Before Rodeo Dr',56.65389,-111.33091,2,1656505
-6044,'','Rodeo Dr After Mustang Rd',56.65532,-111.33440,2,1656506
 6045,'','Gregoire Dr @ Advantage W',56.68393,-111.34886,2,1656507
 6046,'','MacKenzie Blvd Keyano Colle',56.65806,-111.32643,2,1656508
 6050,'','Gregoire Dr Across From Sawri',56.67473,-111.34523,2,1656533
@@ -327,5 +317,3 @@
 73007,'','Heritage Dr After Coventry Dr',56.77861,-111.44712,2,52360667
 73008,'','Heritage Dr Across From Dakin',56.77476,-111.44925,2,52360668
 73009,'','Heritage Dr Before Blackburn',56.77077,-111.45133,2,52360669
-73010,'','North Parsons Walmart',56.78660,-111.46242,0,52360691
-73011,'','North Parsons 2',56.78851,-111.45853,0,52360692
